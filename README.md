@@ -3,3 +3,4 @@
 3. hebb - Neural net with Hebbian rules
 4. porog-experiments with different Threshold
 Приложение-methods
+Fig.3 - рисунок для Приложния
